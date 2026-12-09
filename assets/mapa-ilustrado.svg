@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420">
+<defs><pattern id="p" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#54647a" opacity=".15"/></pattern></defs>
+<rect width="680" height="420" fill="#eef0ed"/><rect width="680" height="420" fill="url(#p)"/>
+<g fill="none" stroke="#fffdf8" stroke-linecap="round"><path d="M-18 104L699 292M-18 180L699 362M-14 259L699 440M64 -15L-29 389M162 -20L66 441M274 -20L178 444M416 -20L317 444M515 -20L418 454M634 -20L532 449M-15 28L699 218" stroke-width="16"/><path d="M-30 310L700 125" stroke-width="41"/></g>
+<path d="M-30 310L700 125" stroke="#dab2a7" stroke-width="3" stroke-dasharray="5 10" fill="none"/>
+<g transform="translate(344 195)"><ellipse cx="0" cy="40" rx="25" ry="7" fill="#455973" opacity=".19"/><path d="M0 42C-11 24-29 10-29-8a29 29 0 1 1 58 0C29 10 11 24 0 42Z" fill="#465670"/><circle cy="-8" r="10" fill="#fffdf8"/></g>
+<g font-family="Arial,sans-serif" fill="#39465b"><text x="29" y="52" font-size="14" font-weight="700" letter-spacing="2.4">VILA CLEMENTINO · SP</text><text transform="translate(440 202) rotate(-14)" font-size="14" font-weight="700" letter-spacing="1">RUA BORGES LAGOA</text><text x="29" y="393" font-size="11" letter-spacing="1">MAPA ILUSTRATIVO · SEM ESCALA</text></g></svg>
